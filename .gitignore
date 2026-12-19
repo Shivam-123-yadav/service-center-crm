@@ -5,3 +5,14 @@ db.sqlite3
 .env
 media/
 staticfiles/
+
+# Local, generated and secret files
+.venv/
+env/
+*.sqlite3
+logs/
+*.log
+nohup.out
+node_modules/
+.vscode/
+.DS_Store
